@@ -72,7 +72,7 @@ const profileJsonLd = {
     knowsAbout: ["Software engineering", "Full-stack development", "Backend APIs", "Data pipelines", "Cloud computing", "React", "TypeScript", "Python", "Java", "AWS"],
     sameAs: [
       "https://github.com/ramprakashyallavula",
-      "https://www.linkedin.com/in/ramprakash-yallavula/",
+      "https://www.linkedin.com/in/ramprakashyallavula/",
     ],
   },
 };

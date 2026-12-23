@@ -77,7 +77,7 @@ export default function Hero() {
                         </Rise>
                         <Rise delay={0.92}><ul className={styles.profiles} aria-label="Profiles">
                             <li><a href="https://github.com/ramprakashyallavula" target="_blank" rel="noopener noreferrer"><Github size={16} aria-hidden="true" />GitHub</a></li>
-                            <li><a href="https://www.linkedin.com/in/ramprakash-yallavula/" target="_blank" rel="noopener noreferrer"><Linkedin size={16} aria-hidden="true" />LinkedIn</a></li>
+                            <li><a href="https://www.linkedin.com/in/ramprakashyallavula/" target="_blank" rel="noopener noreferrer"><Linkedin size={16} aria-hidden="true" />LinkedIn</a></li>
                             <li><a href="mailto:yallavularamprakash@gmail.com"><Mail size={16} aria-hidden="true" />Email</a></li>
                         </ul></Rise>
                     </div>

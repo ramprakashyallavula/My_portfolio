@@ -18,7 +18,7 @@ Ram Prakash Yallavula's personal portfolio for Software Engineer and New Graduat
 
 ## Stack
 
-Next.js 16.4.3 App Router; React/React DOM 19.2.4; strict TypeScript; Tailwind CSS 4 via PostCSS; Framer Motion 12; lucide-react icons; @formspree/react 3. Geist and Geist Mono load through next/font/google; Georgia is the editorial serif fallback/system font. Consult package.json and package-lock.json for exact dependency versions.
+Next.js 16.4.6 App Router; React/React DOM 19.2.4; strict TypeScript; Tailwind CSS 4 via PostCSS; Framer Motion 12; lucide-react icons; @formspree/react 3. Geist and Geist Mono load through next/font/google; Georgia is the editorial serif fallback/system font. Consult package.json and package-lock.json for exact dependency versions.
 
 No database, API routes, authentication, separate UI library, or automated test framework is implemented in this portfolio.
 
